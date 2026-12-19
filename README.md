@@ -393,6 +393,9 @@ If you find any missed paper, feel free to open an issue or PR.
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2303.15108)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://sanghunhan92.github.io/conference/2K2K/)
 
+- [HSRD-100: 100 Photogrammetry Scans of 10 Real People, with Source Photos and Metadata](https://huggingface.co/datasets/digitalrealitylab/HSRD-100) (2025, CC BY 4.0)  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://huggingface.co/datasets/digitalrealitylab/HSRD-100)
+
 ### Aknowledgement
 
 - We thank the template from [Awesome-Video-Diffusion](https://github.com/showlab/Awesome-Video-Diffusion).
